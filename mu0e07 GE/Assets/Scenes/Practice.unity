@@ -311,6 +311,7 @@ GameObject:
   - component: {fileID: 707128749}
   - component: {fileID: 707128750}
   - component: {fileID: 707128751}
+  - component: {fileID: 707128752}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -389,6 +390,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelSystem
   expPerKill: 35000
   killCount: 3
+--- !u!114 &707128752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 707128746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd34d8cb48defb743af6c3e7a4cc277d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleLog
+  damages: b0040000ac0d000020030000e02e0000ac0d0000b6030000
+  criticalLine: 3000
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
