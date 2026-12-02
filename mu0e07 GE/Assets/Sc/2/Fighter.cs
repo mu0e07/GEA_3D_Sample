@@ -1,28 +1,48 @@
-using UnityEngine;
 
 public class Fighter
 {
+    // 필드
     public string name;
     public int hp;
     public int attack;
     public int defense;
 
+    // 생성자
     public Fighter(string name, int hp, int attack, int defense)
     {
-        // 1. 작성
+        this.name = name;
+        this.hp = hp;
+        this.attack = attack;
+        this.defense = defense;
     }
+
+    // 공격 데미지 계산
     public int GetDamageTo(Fighter target)
     {
-        return 0;   // 2. 지우고 작성
+        int damage = attack - target.defense;
+
+        if (damage < 1)
+        {
+            damage = 1;
+        }
+
+        return damage;
     }
 
+    // 데미지 받기
     public void TakeDamage(int damage)
     {
-        // 3. 작성
+        hp -= damage;
+
+        if (hp < 0)
+        {
+            hp = 0;
+        }
     }
 
+    // 사망 확인
     public bool IsDead()
     {
-        return false;   // 4. 지우고 작성
+        return hp <= 0;
     }
 }
