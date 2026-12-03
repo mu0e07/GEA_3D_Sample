@@ -313,6 +313,7 @@ GameObject:
   - component: {fileID: 707128751}
   - component: {fileID: 707128752}
   - component: {fileID: 707128753}
+  - component: {fileID: 707128754}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -412,7 +413,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 707128746}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d69cbbc08c9fb845a55e04d958832a0, type: 3}
   m_Name: 
@@ -423,6 +424,19 @@ MonoBehaviour:
   monsterHp: 80
   monsterAttack: 25
   monsterDefense: 5
+--- !u!114 &707128754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 707128746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b92ceac049552640a9e54fd7bf8dca7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnTimer
+  interval: 2
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
